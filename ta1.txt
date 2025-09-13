@@ -1,0 +1,29 @@
+# Task 1 - Responsive Landing Page
+
+## 📌 Overview
+A **responsive landing page** built with **HTML, CSS, and JavaScript**.  
+It adapts to different screen sizes (desktop, tablet, mobile).
+
+## ✨ Features
+- Responsive navigation bar  
+- Hero section with call-to-action  
+- About & Services section  
+- Contact form  
+- Footer  
+
+## 🛠️ Technologies Used
+- HTML5  
+- CSS3 (Flexbox, Media Queries)  
+- JavaScript  
+
+## 🚀 How to Run
+1. Download or clone this repository.  
+2. Open `index.html` in your browser.  
+
+## 🌐 Live Demo
+Enable GitHub Pages →  
+`https://<your-username>.github.io/Task1-LandingPage/`
+
+## 👩‍💻 Author
+**Chaitali Vijay Gawande**  
+Internship Task for **Prodigy Infotech**
